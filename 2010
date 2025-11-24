@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PrincessRach Digital Empire</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(#ff66cc, #ff99dd);
+        color: #fff;
+        text-align: center;
+        overflow-x: hidden;
+    }
+
+    h1 {
+        font-size: 40px;
+        margin-top: 40px;
+        text-shadow: 0 0 10px #ff00ee;
+    }
+
+    .nav {
+        margin-top: 20px;
+    }
+
+    .nav button {
+        background: #ff33cc;
+        border: none;
+        padding: 15px 30px;
+        margin: 10px;
+        border-radius: 25px;
+        font-size: 18px;
+        color: white;
+        cursor: pointer;
+        box-shadow: 0 0 10px #ff00aa;
+    }
+
+    .slideshow {
+        width: 90%;
+        max-width: 500px;
+        margin: 30px auto;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 0 15px #ff00cc;
+    }
+
+    .slideshow img {
+        width: 100%;
+        border-radius: 20px;
+    }
+
+    footer {
+        margin-top: 50px;
+        font-size: 14px;
+        opacity: 0.8;
+    }
+</style>
+
+</head>
+<body>
+
+<h1>PrincessRach Digital Empire</h1>
+
+<div class="nav">
+    <button onclick="alert('Scrapbook coming soon!')">Scrapbook</button>
+    <button onclick="alert('Sticker Gallery coming soon!')">Stickers</button>
+    <button onclick="alert('Mini Games coming soon!')">Mini-Games</button>
+    <button onclick="alert('Media Vault coming soon!')">Media Vault</button>
+</div>
+
+<div class="slideshow">
+    <img id="slide" src="https://dev-cheekymonkey2011memories.pantheonsite.io/wp-content/uploads/2025/11/GlitterWeb-2012-%E2%80%93-Issue-1.png">
+</div>
+
+<script>
+let images = [
+    "https://dev-cheekymonkey2011memories.pantheonsite.io/wp-content/uploads/2025/11/GlitterWeb-2012-%E2%80%93-Issue-1.png",
+    "https://dev-cheekymonkey2011memories.pantheonsite.io/wp-content/uploads/2025/11/GlitterWeb-2012-Inside-Page.png",
+    "https://dev-cheekymonkey2011memories.pantheonsite.io/wp-content/uploads/2025/11/GlitterWeb2010-Clipart.png",
+    "https://dev-cheekymonkey2011memories.pantheonsite.io/wp-content/uploads/2025/11/PrincessRach-Digital-Empire-Logo.png",
+    "https://dev-cheekymonkey2011memories.pantheonsite.io/wp-content/uploads/2025/11/GlitterWeb2012-Sticker-Sheet.png",
+    "https://dev-cheekymonkey2011memories.pantheonsite.io/wp-content/uploads/2025/11/GlitterWeb-2012-Next-Issue2.png"
+];
+
+let index = 0;
+
+setInterval(() => {
+    index = (index + 1) % images.length;
+    document.getElementById("slide").src = images[index];
+}, 3000);
+</script>
+
+<footer>
+    PrincessRach Digital Empire MVP © 2025
+</footer>
+
+</body>
+</html>
